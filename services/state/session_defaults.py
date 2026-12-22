@@ -18,4 +18,11 @@ def initial_session_defaults():
         "plan_exercise":"Squats",
         "plan_sets":3,
         "plan_reps":10,
+
+        # Common Angles
+        "knee_angle":0,
+        "back_angle":0,
+        "elbow_angle":0,
+        "front_knee_angle":0,
+        "torso_angle":0,
     }
