@@ -25,4 +25,11 @@ def initial_session_defaults():
         "elbow_angle":0,
         "front_knee_angle":0,
         "torso_angle":0,
+
+        # Status Fields
+        "depth_status":"N/A",
+        "body_alignment":"N/A",
+        "hip_status":"N/A",
+        "shoulder_status":"N/A",
+        "swing_status":"N/A",
     }
