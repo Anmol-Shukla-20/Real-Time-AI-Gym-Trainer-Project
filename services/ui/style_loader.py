@@ -11,3 +11,10 @@ def load_css(file_path):    # Reading/Loading style.css
 def inject_local_font(font_path,font_names):
     if not os.path.exists(font_path):
         return
+
+    with open(font_path, "rb") as f:
+        encoded  = base64.b64encode(f.read()).decode()   # Converting Small Images to Text Format... 
+
+        ext = os.path.splitext(font_path)[1].lstrip(".")    # Extension..
+        fmt = {"otf": "opentype"}.get(ext, ext)   # Format..
+        mime = {"otf": "font/otf"}.get(ext, f"font/{ext}")   # MIME Type(text, image, video etc).... OTF = Open Type Format..
