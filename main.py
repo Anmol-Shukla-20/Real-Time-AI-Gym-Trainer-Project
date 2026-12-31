@@ -27,3 +27,10 @@ def main():
             st.caption(f"👤 Logged in {st.session_state.username}")
 
         st.divider()
+       
+        st.subheader("Workout Plan")
+
+        if not workout_started:
+            st.selectbox("Exercise",options=EXERCISE_OPTIONS,key="plan_exercise",placeholder="Choose an Exercise to Start!")
+
+            st.number_input("sets",min_values=0,max_values=50,key="plan_sets",step=1)
