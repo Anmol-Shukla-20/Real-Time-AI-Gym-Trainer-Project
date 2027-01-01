@@ -34,3 +34,11 @@ def main():
             st.selectbox("Exercise",options=EXERCISE_OPTIONS,key="plan_exercise",placeholder="Choose an Exercise to Start!")
 
             st.number_input("sets",min_values=0,max_values=50,key="plan_sets",step=1)
+            
+            st.markdown("")  # empty space...
+
+            start_session_button = st.button("Start session",width="stretch",key="start_session_button")
+
+            if start_session_button:
+                st.session_state["workout_started"] = True
+                st.rerun()
