@@ -42,3 +42,9 @@ def main():
             if start_session_button:
                 st.session_state["workout_started"] = True
                 st.rerun()
+        else:
+            exercise= st.session_state.get("plan_exercise")
+
+            sets = st.session_state.get("plan_sets")
+
+            reps = st.session_state.get("plan_reps")
